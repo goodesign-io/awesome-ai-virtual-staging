@@ -18,7 +18,8 @@ A curated, vendor-transparent field guide to **AI virtual staging**, **structure
 - [6. 10 High-Converting Design Style Sheets & Color Palettes](#6-10-high-converting-design-style-sheets--color-palettes)
 - [7. E-Commerce & Home Merchandising Workflows](#7-e-commerce--home-merchandising-workflows)
 - [8. Multilingual Guides (8 Languages)](#8-multilingual-guides-8-languages)
-- [9. Related Open-Source Repositories](#9-related-open-source-repositories)
+- [9. Home Renovation Visualization Tools](#9-home-renovation-visualization-tools)
+- [10. Related Open-Source Repositories](#10-related-open-source-repositories)
 
 ---
 
@@ -144,7 +145,15 @@ Home decor sellers, lighting studios, and art print brands increasingly replace 
 
 ---
 
-## 9. Related Open-Source Repositories
+## 9. Home Renovation Visualization Tools
+
+Community tools focused on AI-powered before/after renovation rendering for homeowners and contractors:
+
+- [Klarviz](https://klarviz.app) - AI renovation visualizer that generates photorealistic before/after renderings from a single room photo, targeting homeowners planning remodels.
+
+---
+
+## 10. Related Open-Source Repositories
 
 - **[goodesign-io/interior-design-prompts](https://github.com/goodesign-io/interior-design-prompts)** — Structure-preserving AI interior design, virtual staging, repainting, and product scene prompt library (8 languages).
 - **[goodesign-io/ai-room-redesign-showcase](https://github.com/goodesign-io/ai-room-redesign-showcase)** — Before-and-after gallery of real room renovations, virtual staging, twilight conversions, and product scenes.
